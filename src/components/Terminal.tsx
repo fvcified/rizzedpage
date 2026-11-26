@@ -299,13 +299,13 @@ export default function Terminal() {
     if (trimmed === './helpme') {
       addLine(`<span class="terminal-prompt">rizzed@kid:~# </span>${escapeHTML(sanitized)}`);
       addLine('&nbsp;&nbsp;<span class="terminal-bright">./browse</span> &nbsp;; browse audio file', 'dim');
-      addLine('&nbsp;&nbsp;<span class="terminal-bright">./play</span> &nbsp;&nbsp;; play audio', 'dim');
-      addLine('&nbsp;&nbsp;<span class="terminal-bright">./pause</span> &nbsp;; pause audio', 'dim');
-      addLine('&nbsp;&nbsp;<span class="terminal-bright">./stop</span> &nbsp;&nbsp;; stop audio', 'dim');
+      addLine('&nbsp;&nbsp;<span class="terminal-bright">./play</span> &nbsp;&nbsp;&nbsp;; play audio', 'dim');
+      addLine('&nbsp;&nbsp;<span class="terminal-bright">./pause</span> &nbsp;&nbsp;; pause audio', 'dim');
+      addLine('&nbsp;&nbsp;<span class="terminal-bright">./stop</span> &nbsp;&nbsp;&nbsp;; stop audio', 'dim');
       addLine('&nbsp;&nbsp;<span class="terminal-bright">./volume</span> &nbsp;; update volume {0-100}', 'dim');
-      addLine('&nbsp;&nbsp;<span class="terminal-bright">./reset</span> &nbsp;; reset to default', 'dim');
-      addLine('&nbsp;&nbsp;<span class="terminal-bright">./clear</span> &nbsp;; clear terminal', 'dim');
-      addLine('&nbsp;&nbsp;<span class="terminal-bright">./exit</span> &nbsp;&nbsp;; close terminal', 'dim');
+      addLine('&nbsp;&nbsp;<span class="terminal-bright">./reset</span> &nbsp;&nbsp;; reset to default', 'dim');
+      addLine('&nbsp;&nbsp;<span class="terminal-bright">./clear</span> &nbsp;&nbsp;; clear terminal', 'dim');
+      addLine('&nbsp;&nbsp;<span class="terminal-bright">./exit</span> &nbsp;&nbsp;&nbsp;; close terminal', 'dim');
 
     } else if (trimmed === './browse') {
       addLine(`<span class="terminal-prompt">rizzed@kid:~# </span>${escapeHTML(sanitized)}`);
