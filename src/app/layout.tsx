@@ -8,7 +8,7 @@ export const viewport: Viewport = {
 export const metadata: Metadata = {
   title: 'rizzed',
   description: 'A rizzed kid',
-  authors: [{ name: 'Xiao Xli' }],
+  authors: [{ name: 'xli' }],
   keywords: ['ARizzedKid', 'rizzed'],
   metadataBase: new URL('https://rizzed.is-a.dev/'),
   openGraph: {

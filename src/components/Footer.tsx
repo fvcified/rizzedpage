@@ -142,17 +142,17 @@ export default function Footer() {
         mine@
         <a href="https://rizzed.is-a.dev/" target="_blank" rel="noopener noreferrer" className="copyright-link">
           <span className="underline-text">{'{ rizzed }'}</span>
-          <span className="tooltip-bubble">site owned by Xiao Xli</span>
+          <span className="tooltip-bubble">site owned by xli</span>
         </a>
         ; 
         <a href="https://qwertyu.is-a.dev/" target="_blank" rel="noopener noreferrer" className="copyright-link">
          <span className="underline-text">{'{ qwertyu }'}</span>
-         <span className="tooltip-bubble">site owned by Xiao Xli</span>
+         <span className="tooltip-bubble">site owned by xli</span>
         </a>
         ; 
         <a href="https://us.is-a.dev/" target="_blank" rel="noopener noreferrer" className="copyright-link">
          <span className="underline-text">{'{ just us }'}</span>
-         <span className="tooltip-bubble">site owned by Xiao Xli</span>
+         <span className="tooltip-bubble">site owned by xli</span>
         </a>
       </div>
     </footer>
